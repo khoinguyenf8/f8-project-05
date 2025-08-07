@@ -193,10 +193,6 @@ button, input {
     margin:40px 0 20px;
 }
 
-.form__input--email:focus-within .input-email {
-    border:2px solid #7264D6;
-}
-
 .input-email {
     width:100%;
     height:74px;
@@ -210,6 +206,10 @@ button, input {
     transition: all 0.15s linear;
 }
 
+.input-email:focus {
+    border-color: #7264D6;
+}
+
 .input-email::placeholder {
     color: #696D76;
     font-weight: 400;
@@ -221,6 +221,14 @@ button, input {
     right:8px;
     bottom:8px;
     background-color: #7264D6;
+}
+
+.btn-email:hover {
+    transform: scale(1.05);
+}
+
+.btn-email:active {
+    transform: scale(0.9);
 }
 
 .hero__protect {

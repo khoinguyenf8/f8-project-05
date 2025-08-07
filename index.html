@@ -95,7 +95,7 @@
     </head>
     <body>
         <!-- Navbar -->
-        <header class="header sticky">
+        <header class="header sticky" data-aos="zoom-in">
             <div class="container">
                 <div class="header__row">
                     <div class="header__logo">
@@ -863,6 +863,7 @@
                                     />
                                     <button class="btn footer__btn">
                                         <a
+                                            onclick="return"
                                             href="#!"
                                             class="btn__a--link footer__btn--link"
                                             >Subscribe</a
@@ -889,7 +890,9 @@
 
         <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
         <script>
-            AOS.init();
+            AOS.init({
+                once: true,
+            });
         </script>
     </body>
 </html>
